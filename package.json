@@ -1,0 +1,21 @@
+{
+  "name": "yazlab3-cargo-routing",
+  "version": "1.0.0",
+  "description": "Cargo and route planning system for Kocaeli University",
+  "main": "server/index.js",
+  "scripts": {
+    "dev": "concurrently \"npm run server\" \"npm run client\"",
+    "server": "cd server && node index.js",
+    "client": "cd client && npm start",
+    "install-all": "npm install && cd server && npm install && cd ../client && npm install"
+  },
+  "keywords": ["cargo", "routing", "optimization", "vrp"],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
+
+
+
